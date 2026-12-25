@@ -25,7 +25,7 @@ The page folders (`products/`, `product/`, `spare-parts/`, `about/`, `contact/`)
 node tools/build-pages.js
 ```
 
-Edits to `config.js`, product text in `data.js`, images or CSS show up immediately — no rebuild needed.
+Also run it after editing `config.js`, `data.js`, `app.js` or `style.css`, so visitors' browsers load the new version instead of a saved copy.
 
 ## Publish
 

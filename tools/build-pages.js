@@ -20,6 +20,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
+const crypto = require("crypto");
 
 const root = path.resolve(__dirname, "..");
 const ctx = { window: {} };
@@ -35,6 +36,13 @@ const templates = {};
 for (const name of ["home", "products", "product", "spare-parts", "about", "contact", "404"]) {
   templates[name] = fs.readFileSync(path.join(root, "templates", name + ".html"), "utf8");
 }
+
+// Adds ?v=<content hash> to each script and stylesheet so browsers fetch a changed file straight away
+const versioned = (html) => html.replace(/(?:src|href)="(assets\/(?:js|css)\/[^"?]+)"/g, (tag, file) => {
+  const text = fs.readFileSync(path.join(root, file), "utf8").replace(/\r\n/g, "\n");
+  return tag.replace(file, `${file}?v=${crypto.createHash("sha1").update(text).digest("hex").slice(0, 8)}`);
+});
+for (const name in templates) templates[name] = versioned(templates[name]);
 
 // Only the folders this script creates are cleared before rebuilding
 for (const dir of ["products", "product", "spare-parts", "about", "contact"]) {
