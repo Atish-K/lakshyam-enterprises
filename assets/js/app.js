@@ -266,7 +266,7 @@
               <h4>Get in touch</h4>
               <ul class="footer-contact">
                 <li>${ic("phone")}<span><a href="${telHref}">${esc(S.phone)}</a>${S.phone2 ? `<br><a href="${tel2Href}">${esc(S.phone2)}</a>` : ""}</span></li>
-                <li>${ic("mail")}<a href="mailto:${esc(S.email)}">${esc(S.email)}</a></li>
+                <li>${ic("mail")}<span><a href="mailto:${esc(S.email)}">${esc(S.email)}</a><br><a href="mailto:${esc(S.serviceEmail)}">${esc(S.serviceEmail)}</a></span></li>
                 <li>${ic("pin")}<span>${S.address.map(esc).join("<br>")}</span></li>
                 <li>${ic("clock")}<span>${esc(S.hours)}</span></li>
               </ul>
@@ -650,7 +650,7 @@
     $("#c-phone").innerHTML = `<a href="${telHref}">${esc(S.phone)}</a>${S.phone2 ? `<a href="${tel2Href}">${esc(S.phone2)}</a>` : ""}`;
     $("#c-person").innerHTML = `<p>${esc(S.proprietor)}</p><span class="c-sub">${esc(S.proprietorTitle)}</span>`;
     $("#c-wa").innerHTML = `<a href="${waHref(`Hello ${S.name}, `)}" target="_blank" rel="noopener">Chat on WhatsApp</a>`;
-    $("#c-email").innerHTML = `<a href="mailto:${esc(S.email)}">${esc(S.email)}</a>`;
+    $("#c-email").innerHTML = `<p>Sales &amp; enquiries: <a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p><p>Service &amp; support: <a href="mailto:${esc(S.serviceEmail)}">${esc(S.serviceEmail)}</a></p>`;
     $("#c-address").innerHTML = S.address.map(esc).join("<br>");
     $("#c-hours").textContent = S.hours;
 
