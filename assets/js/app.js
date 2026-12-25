@@ -365,7 +365,7 @@
       { n: "Reflow", d: "Reflow ovens & profilers", href: "products/soldering/", p: "n10" },
       { n: "Inspect joints", d: "AOI, microscopes & FAI", href: "products/inspection/", p: "lx520il" },
       { n: "Depanel", d: "Routers, V-cut & cutters", href: "products/depaneling/", p: "v300d" },
-      { n: "THT & wave", d: "Press-fit & wave soldering", href: "products/insertion/", p: "ht450" }
+      { n: "Wave solder", d: "Wave soldering for THT boards", href: "product/ht450/", p: "ht450" }
     ];
     $("#flow").innerHTML = flow.map((s, i) => `
       <a class="flow-step reveal" href="${s.href}">
