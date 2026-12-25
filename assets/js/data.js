@@ -72,19 +72,6 @@ window.CATALOG = {
       apps: ["Prototype & NPI builds", "Low / medium volume SMT", "Red-glue printing", "Repair lines"]
     },
     {
-      id: "hw-tr550", image: "assets/img/products/hw-tr550.jpg", cat: "printing", model: "HW-TR550", art: "cabinet",
-      name: "Temperature & Humidity Conditioner for Stencil Printers",
-      summary: "Keeps the air inside the solder paste printer at a constant temperature and relative humidity, so paste viscosity, tack time and print definition stay stable through every shift and season.",
-      features: [
-        "Holds print-chamber temperature and RH at a constant set point",
-        "Reduces paste drying, slump and viscosity drift during long runs",
-        "Improves print repeatability on fine-pitch apertures",
-        "Designed to connect to SMT solder paste printers"
-      ],
-      specs: [["Model", "HW-TR550"], ["Application", "SMT solder paste printers"]],
-      apps: ["Fine-pitch printing", "Plants without full air-conditioning", "Seasonal humidity control"]
-    },
-    {
       id: "mix500d", image: "assets/img/products/mix500d.jpg", cat: "printing", model: "MIX500D", art: "mixer",
       name: "Solder Paste Mixer / Glue Centrifuge",
       summary: "Brings refrigerated solder paste or glue back to a smooth, uniform consistency without opening the jar. Jars sit at 45° and spin on their own axis while orbiting, which mixes the paste and drives out trapped air in a single cycle.",
@@ -97,28 +84,6 @@ window.CATALOG = {
       specs: [["Model", "MIX500D"], ["Mixing method", "Orbital revolution with 45° axial rotation"], ["Safety", "Double interlock"]],
       apps: ["Solder paste preparation", "SMT red glue", "Dispensing fluids"]
     },
-    {
-      id: "cen3055", image: "assets/img/products/cen3055.jpg", cat: "printing", model: "CEN3055", art: "mixer",
-      name: "Glue Defoaming Centrifuge",
-      summary: "Removes air bubbles from dispensing glue and other syringe-packed fluids before they reach the dispenser, preventing voids, skipped dots and uneven dot size.",
-      features: [
-        "Triple safety design: latch, proximity switch and magnetic sensor",
-        "Accepts most popular glue packages and syringe sizes",
-        "LED display with indicator light and buzzer alerts",
-        "Custom holders available on request"
-      ],
-      specs: [
-        ["Model", "CEN3055"],
-        ["Power", "220 V AC, 50 Hz, 40 W"],
-        ["Rotation speed", "3000 rpm"],
-        ["Working capacity", "30 ml × 2 + 15 ml × 2 (custom on request)"],
-        ["Timer", "0.1 – 9.9 min"],
-        ["Dimensions (W × D × H)", "390 × 390 × 200 mm"],
-        ["Weight", "33 kg"]
-      ],
-      apps: ["Glue & underfill de-aeration", "Syringe-packed fluids", "Dispensing lines"]
-    },
-
     /* ───────────── Pick & place machines ───────────── */
     {
       id: "yrm20", image: "assets/img/products/yrm20.jpg", cat: "placement", model: "YRM20", featured: true,
