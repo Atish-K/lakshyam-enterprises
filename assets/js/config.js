@@ -4,6 +4,10 @@
 window.SITE = {
   name: "Lakshyam Enterprises",
   short: "Lakshyam",
+
+  // Public address of the site, no trailing slash (used in sitemap.xml and search-engine tags)
+  url: "https://lakshyamenterprises.com",
+
   tagline: "Solution Provider for Electronic Manufacturing",
 
   proprietor: "Gayethri S.V",

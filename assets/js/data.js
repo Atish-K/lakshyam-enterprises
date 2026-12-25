@@ -10,6 +10,7 @@
  *   specs    [label, value] pairs; leave empty to show "datasheet on request"
  *   featured true to show on the home page
  *   gallery  optional list of [model code, image name in assets/img/parts] shown as "Available models"
+ *   (each category also has `keywords`, used for the search-engine tags of its pages)
  *   spare    optional { brand, label, fits }: also lists every gallery model on the spare parts page
  */
 window.CATALOG = {
@@ -21,25 +22,25 @@ window.CATALOG = {
   ],
 
   categories: [
-    { id: "printing", div: "line", name: "Solder Paste Printing", art: "printer", blurb: "Stencil printers, print-environment control and paste / glue preparation." },
-    { id: "placement", div: "line", name: "Pick & Place Machines", art: "spi", blurb: "Yamaha, Hanwha / Samsung, JUKI and Panasonic SMT mounters." },
-    { id: "soldering", div: "line", name: "Soldering & Rework", art: "oven", blurb: "Reflow ovens, wave soldering and BGA rework stations." },
-    { id: "insertion", div: "line", name: "Through-Hole & Press-Fit", art: "press", blurb: "Automatic press-fit pin, eyelet and rivet insertion machines." },
-    { id: "depaneling", div: "line", name: "PCB Depaneling", art: "router", blurb: "Routers, V-cut separators and PCB cutters for low-stress singulation." },
-    { id: "handling", div: "line", name: "Conveyors & Board Handling", art: "conveyor", blurb: "Loaders, unloaders, buffers, conveyors and assembly work tables." },
-    { id: "marking", div: "line", name: "Marking & Final Assembly", art: "laser", blurb: "Laser marking for traceability and semi-automatic screw fastening." },
-    { id: "inspection", div: "quality", name: "3D SPI & Optical Inspection", art: "spi", blurb: "Solder paste inspection, AOI, nozzle inspection, FAI and microscopes." },
-    { id: "testing", div: "quality", cover: "hw-12", name: "Test & Measurement", art: "tester", blurb: "Peel-strength testers and barcode / QR code verification." },
-    { id: "profiling", div: "quality", name: "Reflow Profiling", art: "profiler", blurb: "KIC profilers, reflow checkers and thermocouples." },
-    { id: "cleaning", div: "support", name: "Cleaning Systems", art: "cleaner", blurb: "Stencil, squeegee, PCB and fixture cleaners, filters and cleaning agents." },
-    { id: "msd", div: "support", cover: "adh-1400-02", name: "Moisture & Dry Storage", art: "cabinet", blurb: "Dry cabinets, low-humidity baking ovens and vacuum packing for MSDs." },
-    { id: "material", div: "support", name: "Material Handling", art: "reel", blurb: "Smart reel storage, taping, counting, programming and PCB magazines." },
-    { id: "splicing", div: "support", name: "Reel Splicing", art: "splice", blurb: "Automatic splicers, splice tools, clips and tapes for SMD reels." },
-    { id: "nozzles", div: "supplies", name: "SMT Nozzles", art: "nozzle", blurb: "Pick-up nozzles for FUJI, JUKI, Yamaha and Hanwha / Samsung mounters." },
-    { id: "feeders", div: "supplies", name: "SMT Feeders", art: "reel", blurb: "Tape, stick and tube feeders for Yamaha, JUKI, Hanwha and Panasonic, plus calibration." },
-    { id: "consumables", div: "supplies", name: "SMT Consumables", art: "drum", blurb: "Stencil wiper rolls, solder paste, lubricants, greases and oven cleaners." },
-    { id: "adhesives", div: "supplies", cover: "jt-module", name: "Electronic Adhesives", art: "syringe", blurb: "Underfill, module, thermal, protective and structural adhesives." },
-    { id: "cleanroom", div: "supplies", name: "Cleanroom & ESD", art: "wipe", blurb: "Lint-free wipes, cleanroom swabs, gloves and face masks." }
+    { id: "printing", keywords: "solder paste printer, stencil printer, SMT screen printer, automatic solder paste printing machine, PCB stencil printing machine", div: "line", name: "Solder Paste Printing", art: "printer", blurb: "Automatic and semi-automatic solder paste printers, stencil printers and paste mixers." },
+    { id: "placement", keywords: "pick and place machine, SMT mounter, chip mounter, SMT placement machine", div: "line", name: "Pick & Place Machines", art: "spi", blurb: "Yamaha, Hanwha / Samsung, JUKI and Panasonic SMT mounters." },
+    { id: "soldering", keywords: "reflow oven, wave soldering machine, BGA rework station, lead-free soldering", div: "line", name: "Soldering & Rework", art: "oven", blurb: "Reflow ovens, wave soldering and BGA rework stations." },
+    { id: "insertion", keywords: "press-fit machine, pin insertion machine, through-hole insertion", div: "line", name: "Through-Hole & Press-Fit", art: "press", blurb: "Automatic press-fit pin, eyelet and rivet insertion machines." },
+    { id: "depaneling", keywords: "PCB depaneling machine, PCB router, V-cut separator, PCB cutter", div: "line", name: "PCB Depaneling", art: "router", blurb: "Routers, V-cut separators and PCB cutters for low-stress singulation." },
+    { id: "handling", keywords: "PCB conveyor, PCB loader, PCB unloader, SMT board handling", div: "line", name: "Conveyors & Board Handling", art: "conveyor", blurb: "Loaders, unloaders, buffers, conveyors and assembly work tables." },
+    { id: "marking", keywords: "laser marking machine, PCB laser marking machine, QR code laser marking, barcode laser marker, PCB traceability", div: "line", name: "Marking & Final Assembly", art: "laser", blurb: "In-line laser marking of barcodes, QR codes and serial numbers for PCB traceability." },
+    { id: "inspection", keywords: "visual inspection machine, 3D SPI machine, solder paste inspection, AOI machine, automatic optical inspection, 3D AOI", div: "quality", name: "3D SPI & Optical Inspection", art: "spi", blurb: "3D solder paste inspection (SPI), 2D and 3D AOI, nozzle inspection, FAI and microscopes." },
+    { id: "testing", keywords: "peel strength tester, barcode verifier, SMT test equipment", div: "quality", cover: "hw-12", name: "Test & Measurement", art: "tester", blurb: "Peel-strength testers and barcode / QR code verification." },
+    { id: "profiling", keywords: "reflow profiler, KIC profiler, thermocouple, reflow checker", div: "quality", name: "Reflow Profiling", art: "profiler", blurb: "KIC profilers, reflow checkers and thermocouples." },
+    { id: "cleaning", keywords: "stencil cleaning machine, PCB cleaning machine, squeegee cleaner", div: "support", name: "Cleaning Systems", art: "cleaner", blurb: "Stencil, squeegee, PCB and fixture cleaners, filters and cleaning agents." },
+    { id: "msd", keywords: "dry cabinet, moisture control cabinet, MSD storage, baking oven", div: "support", cover: "adh-1400-02", name: "Moisture & Dry Storage", art: "cabinet", blurb: "Dry cabinets, low-humidity baking ovens and vacuum packing for MSDs." },
+    { id: "material", keywords: "SMD reel storage, component counter, PCB magazine rack", div: "support", name: "Material Handling", art: "reel", blurb: "Smart reel storage, taping, counting, programming and PCB magazines." },
+    { id: "splicing", keywords: "SMD splice tape, reel splicing tool, SMT splicing machine", div: "support", name: "Reel Splicing", art: "splice", blurb: "Automatic splicers, splice tools, clips and tapes for SMD reels." },
+    { id: "nozzles", keywords: "SMT nozzle, Yamaha nozzle, JUKI nozzle, FUJI nozzle, Samsung nozzle, Hanwha nozzle", div: "supplies", name: "SMT Nozzles", art: "nozzle", blurb: "Pick-up nozzles for FUJI, JUKI, Yamaha and Hanwha / Samsung mounters." },
+    { id: "feeders", keywords: "SMT feeder, Yamaha feeder, JUKI feeder, Hanwha feeder, Panasonic feeder", div: "supplies", name: "SMT Feeders", art: "reel", blurb: "Tape, stick and tube feeders for Yamaha, JUKI, Hanwha and Panasonic, plus calibration." },
+    { id: "consumables", keywords: "stencil wiper roll, solder paste, SMT grease, SMT consumables", div: "supplies", name: "SMT Consumables", art: "drum", blurb: "Stencil wiper rolls, solder paste, lubricants, greases and oven cleaners." },
+    { id: "adhesives", keywords: "electronic adhesive, underfill, SMT adhesive, thermal adhesive", div: "supplies", cover: "jt-module", name: "Electronic Adhesives", art: "syringe", blurb: "Underfill, module, thermal, protective and structural adhesives." },
+    { id: "cleanroom", keywords: "cleanroom wipes, ESD gloves, lint-free wipes, cleanroom swabs", div: "supplies", name: "Cleanroom & ESD", art: "wipe", blurb: "Lint-free wipes, cleanroom swabs, gloves and face masks." }
   ],
 
   products: [
@@ -70,6 +71,323 @@ window.CATALOG = {
         ["Board types", "Single- and double-sided PCBs"]
       ],
       apps: ["Prototype & NPI builds", "Low / medium volume SMT", "Red-glue printing", "Repair lines"]
+    },
+    {
+      id: "right-ase", image: "assets/img/products/right-ase.jpg", cat: "printing", model: "RIGHT ASE",
+      name: "RIGHT ASE Automatic Stencil Printer",
+      summary: "A compact, cost-effective automatic stencil printer for medium-batch SMT assembly. Vision and optical positioning with automatic Y-direction stencil alignment deliver ±0.01 mm repeat accuracy and a 7 s print cycle, with MES / Industry 4.0 connectivity built in.",
+      features: [
+        "High-precision vision and optical system for accurate PCB-stencil alignment",
+        "Automatic Y-direction stencil positioning reduces manual adjustment",
+        "Single- or dual-squeegee printing configurations",
+        "Three-stage demoulding and multiple stencil cleaning modes (dry, wet, vacuum)",
+        "1.3 MP camera, 150 ms camera cycle, 2D print-defect detection",
+        "MES and Industry 4.0 interface for smart-factory management"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "ASE"],
+        ["Repeat position accuracy", "±0.01 mm"],
+        ["Printing accuracy", "±0.025 mm"],
+        ["Cycle time", "7 s (excl. cleaning) / 14 s (incl. cleaning)"],
+        ["Changeover time", "5 min"],
+        ["Stencil cleaning", "Dry wipe, wet wipe, vacuum - 3 modes"],
+        ["Camera", "1.3 MP digital, 150 ms cycle"],
+        ["2D inspection", "Low tin / missing print / continuous tin detection"],
+        ["Connectivity", "MES & Industry 4.0"]
+      ],
+      apps: ["Medium-batch SMT", "Consumer electronics", "LED", "EMS"]
+    },
+    {
+      id: "right-a5", image: "assets/img/products/right-a5.jpg", cat: "printing", model: "RIGHT A5",
+      name: "RIGHT A5 Full-Automatic Vision Screen Printer",
+      summary: "A full-automatic vision solder paste printer for stable, repeatable printing on boards up to 400 × 340 mm. Stencil positioning, vision & optical alignment and RIGHT's platform calibration system achieve ±0.022 mm printing accuracy (CPK ≥ 2.0) with a sub-7 s print cycle.",
+      features: [
+        "Stencil positioning system with automatic Y-direction alignment",
+        "High-precision vision and optical fiducial system",
+        "RIGHT special platform calibration for stable PCB support",
+        "Single or dual squeegee printing",
+        "Multiple stencil cleaning modes keep print quality consistent",
+        "MES & Industry 4.0 connectivity"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "A5"],
+        ["Repeat position accuracy", "±0.01 mm (CPK ≥ 2.0)"],
+        ["Printing accuracy", "±0.022 mm (CPK ≥ 2.0)"],
+        ["Cycle time", "<7 s (excl. cleaning) / 14 s (incl. cleaning)"],
+        ["Changeover time", "<5 min"],
+        ["Screen frame", "370 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 400 × 340 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Transport", "900 ± 40 mm, up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 2.5 kW / ≈1000 kg"],
+        ["Dimensions", "1220 × 1375 × 1500 mm"]
+      ],
+      apps: ["Medium-volume SMT", "Consumer electronics", "Industrial", "EMS"]
+    },
+    {
+      id: "right-a6s", image: "assets/img/products/right-a6s.jpg", cat: "printing", model: "RIGHT A6s",
+      name: "RIGHT A6s High-Precision Automatic Screen Printer",
+      summary: "RIGHT's high-precision automatic screen printer for boards up to 510 × 340 mm. Combines squeegee, cleaning and vision systems with ±0.02 mm printing accuracy (CPK ≥ 2.0), sub-7 s cycle and optional dual-machine tandem expansion.",
+      features: [
+        "Integrated squeegee, cleaning and vision / optical systems",
+        "Automatic Y-direction stencil positioning",
+        "±0.02 mm printing accuracy at CPK ≥ 2.0",
+        "Single / dual squeegee printing, multiple cleaning modes",
+        "Dual-machine tandem expansion option",
+        "MES and Industry 4.0 system docking"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "A6s"],
+        ["Repeat position accuracy", "±0.01 mm (CPK ≥ 2.0)"],
+        ["Printing accuracy", "±0.02 mm (CPK ≥ 2.0)"],
+        ["Cycle time", "<7 s (excl. cleaning) / 14 s (incl. cleaning)"],
+        ["Changeover time", "<5 min"],
+        ["Screen frame", "470 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 510 × 340 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Transport", "900 ± 40 mm, up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 2.5 kW / ≈1000 kg"],
+        ["Dimensions", "1220 × 1425 × 1500 mm"]
+      ],
+      apps: ["Medium-volume SMT", "Automotive electronics", "Consumer", "EMS"]
+    },
+    {
+      id: "right-pm5", image: "assets/img/products/right-pm5.jpg", cat: "printing", model: "RIGHT PM5",
+      name: "RIGHT PM5 Automatic SMT Stencil Printer",
+      summary: "An automatic stencil printer with automatic solder-paste adding and inspection, reaching ±0.022 mm printing accuracy on boards up to 400 × 340 mm (510 × 340 mm option). Magnetic-pin board support and multiple cleaning modes suit medium-volume PCBA production.",
+      features: [
+        "Automatic solder paste adding and inspection function",
+        "High-precision visual positioning, ±0.022 mm printing accuracy",
+        "Automatic Y-direction stencil positioning",
+        "Magnetic pin / support block board support system",
+        "Single or dual squeegee, multiple stencil cleaning modes",
+        "MES and Industry 4.0 interconnection"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "PM5"],
+        ["Printing accuracy", "±0.022 mm"],
+        ["Screen frame", "370 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 400 × 340 mm (510 × 340 option)"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "5 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-20 kg"],
+        ["Release", "0-20 mm at 0-20 mm/s"],
+        ["Transport", "900 ± 40 mm, segment-controlled up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 2.5 kW / 1000 kg"]
+      ],
+      apps: ["PCBA assembly", "Medium-volume SMT", "Consumer", "EMS"]
+    },
+    {
+      id: "right-pm9", image: "assets/img/products/right-pm9.jpg", cat: "printing", model: "RIGHT PM9",
+      name: "RIGHT PM9 Single & Double-Side SMT Printer",
+      summary: "A high-precision printer for single- and double-sided boards up to 510 × 340 mm, reaching ±0.017 mm printing accuracy. Automatic paste adding, three-stage demoulding and a flexible z-direction pressure plate with vacuum adsorption handle demanding boards.",
+      features: [
+        "±0.017 mm printing accuracy",
+        "Automatic solder paste adding and inspection",
+        "Single & double-sided PCB printing",
+        "Flexible side clamp, retractable z-direction pressure plate and vacuum adsorption",
+        "Three-stage demoulding for clean print release",
+        "MES and Industry 4.0 interconnection"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "PM9"],
+        ["Printing accuracy", "±0.017 mm"],
+        ["Screen frame", "470 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 510 × 340 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "5 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Demoulding", "Three-stage, 0-20 mm at 0-20 mm/s"],
+        ["Transport", "900 ± 40 mm, 4-direction, up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 3 kW / 1100 kg"]
+      ],
+      apps: ["Double-sided PCBA", "Medium-volume SMT", "Automotive", "EMS"]
+    },
+    {
+      id: "right-ama", image: "assets/img/products/right-ama.jpg", cat: "printing", model: "RIGHT AMA",
+      name: "RIGHT AMA High-Precision Screen Printer",
+      summary: "A high-precision screen printer for boards up to 510 × 510 mm at ±0.018 mm printing accuracy. Automatically adjustable platform height and vacuum adsorption support heavier boards up to 6 kg.",
+      features: [
+        "Handles boards up to 510 × 510 mm",
+        "±0.018 mm printing accuracy with visual positioning",
+        "Automatic solder paste adding and inspection",
+        "Vacuum adsorption, flexible side clamps, z-direction pressure plate",
+        "Automatically adjustable platform height, 30 mm board clearance",
+        "MES and Industry 4.0 interconnection"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "AMA"],
+        ["Printing accuracy", "±0.018 mm"],
+        ["Screen frame", "470 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 510 × 510 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "6 kg"],
+        ["Board height", "30 mm"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Transport", "900 ± 40 mm, 4-direction, up to 1500 mm/s"]
+      ],
+      apps: ["Medium-volume SMT", "LED", "Industrial electronics", "Consumer electronics"]
+    },
+    {
+      id: "right-a10", image: "assets/img/products/right-a10.jpg", cat: "printing", model: "RIGHT A10",
+      name: "RIGHT A10 High-Accuracy Automatic Stencil Printer",
+      summary: "A fully automatic solder paste printer for boards up to 470 × 350 mm, with ±0.02 mm printing accuracy (CPK ≥ 2.0), a cycle under 7 s and MES / Industry 4.0 connectivity.",
+      features: [
+        "±0.02 mm printing accuracy at CPK ≥ 2.0",
+        "Vision and optical PCB-stencil alignment",
+        "Automatic Y-direction stencil positioning",
+        "Single or dual squeegee, multiple stencil cleaning modes",
+        "Dual-machine tandem expansion",
+        "MES and Industry 4.0 connectivity"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "A10"],
+        ["Repeat position accuracy", "±0.01 mm (CPK ≥ 2.0)"],
+        ["Printing accuracy", "±0.02 mm (CPK ≥ 2.0)"],
+        ["Cycle time", "<7 s (excl. cleaning and printing) / 14 s (incl. cleaning)"],
+        ["Changeover time", "<5 min"],
+        ["Screen frame", "470 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 470 × 350 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "4 kg"],
+        ["Power / weight", "AC 220 V, 2.5 kW / ≈1100 kg"],
+        ["Dimensions", "1180 × 1390 × 1500 mm"]
+      ],
+      apps: ["Consumer electronics", "LED", "Automotive electronics", "EMS"]
+    },
+    {
+      id: "right-ams", image: "assets/img/products/right-ams.jpg", cat: "printing", model: "RIGHT AMS",
+      name: "RIGHT AMS Fine-Pitch Automatic Stencil Printer",
+      summary: "An in-line automatic stencil printer for mini LED, semiconductor, smartphone and wearable work, built for 03015 components and 0.15 pitch on boards up to 510 × 510 mm.",
+      features: [
+        "Fine-pitch printing for 03015 components and 0.15 pitch",
+        "Vision and optical PCB-stencil alignment",
+        "Automatic Y-direction stencil positioning",
+        "Side clamps, vacuum adsorption and retractable z-direction pressure plate",
+        "Automatically adjustable platform height",
+        "MES and Industry 4.0 connectivity"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "AMS"],
+        ["Screen frame", "470 × 370 to 737 × 737 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 510 × 510 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "6 kg"],
+        ["Board height", "30 mm"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Transport", "900 ± 40 mm, 4-direction, up to 1500 mm/s"]
+      ],
+      apps: ["Mini LED", "Semiconductor printing", "Smartphones", "Wearables"]
+    },
+    {
+      id: "right-m6", image: "assets/img/products/right-m6.jpg", cat: "printing", model: "RIGHT M6",
+      name: "RIGHT M6 Fully Automatic Stencil Printer",
+      summary: "A fully automatic stencil printer for boards up to 650 × 340 mm, with a suspended direct-coupled squeegee, four stencil cleaning modes and quick program setup.",
+      features: [
+        "Arch-bridge suspended, direct-coupled squeegee structure",
+        "Special belt conveyor prevents PCB jamming",
+        "High-brightness, uniform coaxial ring light source",
+        "Dry, wet, vacuum and manual stencil cleaning modes",
+        "Direct-drive motor for speed and precision",
+        "New program setup in 5-10 minutes"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "M6"],
+        ["Screen frame", "520 × 400 to 850 × 750 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 650 × 340 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "6 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Transport", "Segment-controlled, up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 2.5 kW / 1100 kg"]
+      ],
+      apps: ["Consumer electronics", "LED", "Automotive electronics", "EMS"]
+    },
+    {
+      id: "right-m8", image: "assets/img/products/right-m8.jpg", cat: "printing", model: "RIGHT M8",
+      name: "RIGHT M8 Large-Board Automatic Stencil Printer",
+      summary: "A fully automatic stencil printer for large boards up to 650 × 610 mm and 7 kg, with a suspended direct-coupled squeegee and four stencil cleaning modes.",
+      features: [
+        "Arch-bridge suspended, direct-coupled squeegee structure",
+        "Special belt conveyor prevents PCB jamming",
+        "High-brightness, uniform coaxial ring light source",
+        "Dry, wet, vacuum and manual stencil cleaning modes",
+        "Direct-drive motor for speed and precision",
+        "New program setup in 5-10 minutes"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "M8"],
+        ["Screen frame", "520 × 400 to 850 × 850 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 650 × 610 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "7 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Transport", "Segment-controlled, up to 1500 mm/s"],
+        ["Weight", "1200 kg"]
+      ],
+      apps: ["Large boards", "Consumer electronics", "LED", "Automotive electronics"]
+    },
+    {
+      id: "right-m9", image: "assets/img/products/right-m9.jpg", cat: "printing", model: "RIGHT M9",
+      name: "RIGHT M9 Automatic Stencil Printer for SMT Lines",
+      summary: "An in-line automatic stencil printer for boards up to 650 × 340 mm, with a suspended direct-coupled squeegee, jam-resistant belt conveyor and four stencil cleaning modes.",
+      features: [
+        "Arch-bridge suspended, direct-coupled squeegee structure",
+        "Special belt conveyor prevents PCB jamming",
+        "High-brightness, uniform coaxial ring light source",
+        "Dry, wet, vacuum and manual stencil cleaning modes",
+        "Direct-drive motor for speed and precision",
+        "New program setup in 5-10 minutes"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "M9"],
+        ["Screen frame", "520 × 400 to 850 × 750 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 650 × 340 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "6 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Transport", "Segment-controlled, up to 1500 mm/s"],
+        ["Power / weight", "AC 220 V, 2.5 kW / 1100 kg"]
+      ],
+      apps: ["Consumer electronics", "LED", "Automotive electronics", "EMS"]
+    },
+    {
+      id: "right-l12", image: "assets/img/products/right-l12.jpg", cat: "printing", model: "RIGHT L12",
+      name: "RIGHT L12 Long-Board Automatic Stencil Printer",
+      summary: "A fully automatic vision printer for long boards up to 1200 × 350 mm. It prints to ±0.025 mm with a cycle as low as 7 s for continuous, high-volume SMT production.",
+      features: [
+        "Long boards up to 1200 × 350 mm",
+        "Printing accuracy up to ±0.025 mm",
+        "Printing cycle as low as 7 seconds",
+        "Automatic stencil positioning and visual alignment",
+        "Three-stage demoulding and multiple stencil cleaning modes",
+        "MES and Industry 4.0 connectivity"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "L12"],
+        ["Printing accuracy", "±0.025 mm"],
+        ["Cycle time", "As low as 7 s"],
+        ["Screen frame", "470 × 300 to 1500 × 750 mm, 20-40 mm thick"],
+        ["PCB size", "50 × 50 to 1200 × 350 mm"],
+        ["PCB thickness / warpage", "0.4-6 mm / <1%"],
+        ["Max PCB weight", "7 kg"],
+        ["Print speed / pressure", "10-200 mm/s / 0.5-25 kg"],
+        ["Demoulding", "Three-stage"],
+        ["Transport", "4-direction, up to 1500 mm/s"]
+      ],
+      apps: ["Long boards", "High-volume SMT"]
     },
     {
       id: "mix500d", image: "assets/img/products/mix500d.jpg", cat: "printing", model: "MIX500D", art: "mixer",
@@ -529,45 +847,199 @@ window.CATALOG = {
 
     /* ───────────── Marking & final assembly ───────────── */
     {
-      id: "lm-450", image: "assets/img/products/lm-450.png", cat: "marking", model: "LM-450", featured: true,
-      name: "Automatic PCB Laser Marking Machine",
-      summary: "An in-line laser marker that engraves 1D / 2D codes, text, serial numbers and logos onto PCBs for traceability. XY motion, CCD + fiducial positioning, automatic width adjustment and on-line code reading are built in.",
+      id: "right-rlm-100", image: "assets/img/products/right-rlm-100.jpg", cat: "marking", model: "RIGHT RLM-100", featured: true,
+      name: "RIGHT RLM-100 In-Line PCB Laser Marking Machine",
+      summary: "A single-laser, single-lane in-line marker for traceability and anti-counterfeit codes on boards up to 460 × 400 mm.",
       features: [
-        "Fully automatic, PC-based software on Windows",
-        "CO₂ or fibre laser source, positioned by XY stage and CCD + mark",
-        "Marks text, numbers, graphics, serials, logos, barcodes and 2D codes",
-        "Built-in board flipper for double-sided marking",
-        "Optional upper and lower dual-laser configuration",
-        "Connects to shop-floor and MES systems",
-        "Imports Gerber and DXF files",
-        "No consumables"
+        "Track or adsorption-platform version to suit the product",
+        "Runs in-line, or off-line with loader and unloader",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
       ],
       specs: [
-        ["Model", "LM-450"],
-        ["Laser source", "CO₂ or fibre (configurable)"],
-        ["Positioning", "XY stage + CCD fiducial"],
-        ["Marking accuracy", "Within 0.02 mm"],
-        ["Double-sided", "Yes, built-in flipper"],
-        ["Dual laser", "Optional upper + lower"],
-        ["File import", "Gerber, DXF"],
-        ["Materials", "PCB, FPC, metal shields, semiconductor chips"],
-        ["Software", "PC, Windows"]
+        ["Brand", "RIGHT Automation"],
+        ["Model", "RLM-100"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 450 × 400 mm"],
+        ["PCB size", "Up to 460 × 400 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Dimensions / weight", "1000 × 1580 × 1620 mm / 590 kg"]
       ],
-      apps: ["PCB traceability", "FPC marking", "Shield-can marking"]
+      apps: ["PCB traceability", "SMT lines", "Anti-counterfeit marking"]
     },
     {
-      id: "sd10", image: "assets/img/products/sd10.png", cat: "marking", model: "SD10", art: "screw",
-      name: "Semi-Automatic Screw Driving Machine",
-      summary: "A screw-fastening cell with two working tables, an electric screwdriver and a Japanese-brand screw feeder. Error-proofing catches loose, floating or missing screws.",
+      id: "right-r510", image: "assets/img/products/right-r510.jpg", cat: "marking", model: "RIGHT R510",
+      name: "RIGHT R510 In-Line PCB Laser Marking Machine",
+      summary: "A single-laser, single-lane in-line marker with coaxial vision for boards up to 510 × 460 mm.",
       features: [
-        "Two working tables: load one while the other is fastened",
-        "Easy to operate and program",
-        "Flexible tooling for multiple products",
-        "Japanese-brand screw feeder",
-        "Error-proofing against loose, floating and missing screws"
+        "Track or adsorption-platform version to suit the product",
+        "Runs in-line, or off-line with loader and unloader",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
       ],
-      specs: [["Model", "SD10"], ["Work tables", "2"], ["Screwdriver", "Electric"], ["Screw feeding", "Automatic feeder"]],
-      apps: ["Mobile & consumer devices", "Box build", "Module assembly"]
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R510"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 510 × 460 mm"],
+        ["PCB size", "Up to 510 × 460 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈2500 W"],
+        ["Dimensions / weight", "950 × 1565 × 1580 mm / 550 kg"]
+      ],
+      apps: ["PCB traceability", "SMT lines", "Anti-counterfeit marking"]
+    },
+    {
+      id: "right-r510h", image: "assets/img/products/right-r510h.jpg", cat: "marking", model: "RIGHT R510H",
+      name: "RIGHT R510H Double-Sided PCB Laser Marking Machine",
+      summary: "An in-line laser marker with a built-in board flipper and three-section conveyor, marking both sides of boards up to 510 × 460 mm.",
+      features: [
+        "Built-in servo-driven flipper for double-sided marking",
+        "Three-section conveyor",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R510H"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 460 × 450 mm"],
+        ["PCB size", "Up to 510 × 460 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈2500 W"],
+        ["Dimensions / weight", "1480 × 1650 × 1620 mm / 790 kg"]
+      ],
+      apps: ["Double-sided PCBs", "PCB traceability", "SMT lines", "Anti-counterfeit marking"]
+    },
+    {
+      id: "right-r460h", image: "assets/img/products/right-r460h.jpg", cat: "marking", model: "RIGHT R460H",
+      name: "RIGHT R460H Double-Sided PCB Laser Marking Machine",
+      summary: "An in-line laser marker with a built-in board flipper and two-section conveyor, marking both sides of boards up to 500 × 450 mm.",
+      features: [
+        "Built-in servo-driven flipper for double-sided marking",
+        "Two-section conveyor",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R460H"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 460 × 450 mm"],
+        ["PCB size", "Up to 500 × 450 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈2500 W"],
+        ["Dimensions / weight", "1000 × 1580 × 1620 mm / 650 kg"]
+      ],
+      apps: ["Double-sided PCBs", "PCB traceability", "SMT lines", "Anti-counterfeit marking"]
+    },
+    {
+      id: "right-r400tb", image: "assets/img/products/right-r400tb.jpg", cat: "marking", model: "RIGHT R400TB",
+      name: "RIGHT R400TB Double-Head PCB Laser Marking Machine",
+      summary: "An in-line marker with two lasers that work at the same time for higher output. The two heads can use different laser types.",
+      features: [
+        "Two laser heads mark at the same time",
+        "Each head can be fitted with a different laser type",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R400TB"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 450 × 400 mm"],
+        ["PCB size", "Up to 500 × 400 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈3000 W"],
+        ["Dimensions / weight", "1050 × 1950 × 1600 mm / 750 kg"]
+      ],
+      apps: ["PCB traceability", "SMT lines", "Anti-counterfeit marking"]
+    },
+    {
+      id: "right-r400dl", image: "assets/img/products/right-r400dl.jpg", cat: "marking", model: "RIGHT R400DL",
+      name: "RIGHT R400DL Dual-Lane PCB Laser Marking Machine",
+      summary: "A single-head, dual-lane in-line marker for dual-lane SMT lines that also takes larger boards in single-lane mode.",
+      features: [
+        "Dual-lane transport with adjustable rails to match different SMT machines",
+        "Can also be loaded by hand off-line",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R400DL"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "Single lane 510 × 595 mm, dual lane 510 × 300 mm"],
+        ["PCB size", "Single lane 600 × 595 mm, dual lane 600 × 300 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈2500 W"],
+        ["Dimensions / weight", "1030 × 1860 × 1620 mm / 730 kg"]
+      ],
+      apps: ["Dual-lane SMT lines", "PCB traceability", "SMT lines", "Anti-counterfeit marking"]
+    },
+    {
+      id: "right-r800", image: "assets/img/products/right-r800.jpg", cat: "marking", model: "RIGHT R800",
+      name: "RIGHT R800 Large-Format PCB Laser Marking Machine",
+      summary: "A laser marker designed for large PCBs, covering boards up to 800 × 500 mm.",
+      features: [
+        "Track or adsorption-platform version to suit the product",
+        "Runs in-line, or off-line with loader and unloader",
+        "Coaxial vision correction for accurate marking on rigid, flexible and deformed boards",
+        "Marks 1D barcodes, QR, Data Matrix and other 2D codes from 1.5 × 1.5 mm",
+        "2 / 3 / 4-point auto positioning; reads codes back, logs data and alarms on failure",
+        "Connects to ERP, MES and SAP; accepts DXF, PLT, Excel and TXT files"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "R800"],
+        ["Laser source", "UV / green / fibre / CO₂ (configurable)"],
+        ["Laser power", "UV 3-5 W, green 7-10 W, fibre or CO₂ 10-30 W"],
+        ["Marking range", "50 × 50 to 800 × 500 mm"],
+        ["PCB size", "50 × 50 to 800 × 500 mm"],
+        ["PCB thickness", "0.5-5 mm (thicker on request)"],
+        ["Marking accuracy", "±0.05 mm"],
+        ["Repeat accuracy", "±0.02 mm"],
+        ["Marking speed", "Up to 7000 mm/s"],
+        ["Power", "220 V / 50 Hz, ≈2500 W"],
+        ["Dimensions / weight", "1480 × 1650 × 1620 mm / 790 kg"]
+      ],
+      apps: ["Large boards", "PCB traceability", "SMT lines", "Anti-counterfeit marking"]
     },
 
     /* ───────────── Inspection ───────────── */
@@ -606,6 +1078,164 @@ window.CATALOG = {
       ],
       specs: [["Model", "S8080"], ["Measurement", "3D, PSLM structured light"], ["Programming", "Gerber import or manual Teach"]],
       apps: ["In-line paste inspection", "High-mix production"]
+    },
+    {
+      id: "right-s216-s218", image: "assets/img/products/right-s216-s218.jpg", cat: "inspection", model: "RIGHT S216 / S218 / Leap", variants: ["S216", "S216D", "S218", "S218D", "Leap"],
+      name: "RIGHT S216 / S218 / Leap 3D Solder Paste Inspection (SPI)",
+      summary: "In-line 3D SPI machines that check every solder paste deposit for volume, area, height, offset, bridging and shape. Available in single-lane and dual-lane versions.",
+      features: [
+        "Blue DLP programmable projection for full 2D and 3D inspection",
+        "AI algorithms with high-speed GPU computing",
+        "Finds missing, insufficient or excess paste, bridging, offset and poor shape",
+        "Single-lane and dual-lane models",
+        "Gerber and CAD import, or manual Teach",
+        "Industry 4.0 link to printers, mounters and MES"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Measurement", "3D, blue DLP"],
+        ["Measures", "Volume, area, height, XY offset, shape"],
+        ["Camera", "5 MP or 12 MP, depending on model"],
+        ["Resolution", "20 µm standard (15 / 10 / 8 / 5 µm optional)"],
+        ["Repeat accuracy", "Height ≤1 µm, volume / area <1% (4 sigma)"],
+        ["Paste height range", "±550 µm (±1200 µm optional)"],
+        ["Smallest component", "01005 / 03015 (008004 optional)"],
+        ["PCB size, single lane", "50 × 50 to 510 × 510 mm"],
+        ["PCB size, dual lane", "50 × 50 to 510 × 310 mm ×2 lanes, or 510 × 580 mm in single-lane mode"],
+        ["Power", "220 V, 1 kW"]
+      ],
+      apps: ["Consumer electronics", "Automotive electronics", "Medical & industrial", "FPC & HDI boards"]
+    },
+    {
+      id: "right-s216", image: "assets/img/products/right-s216.jpg", cat: "inspection", model: "RIGHT S216",
+      name: "RIGHT S216 In-Line High-Speed 3D SPI",
+      summary: "A high-speed in-line 3D solder paste inspection machine with GPU computing and on-line programming, so one operator can look after several machines.",
+      features: [
+        "Programmable digital projector restores the true 3D shape of the paste",
+        "AI algorithm with whole-board and area-array test modes",
+        "GPU computing with on-line programming and debugging",
+        "One operator can run several machines",
+        "Industry 4.0 link to printers and placement machines"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Model", "S216"],
+        ["Measurement", "3D, blue DLP"],
+        ["Measures", "Volume, area, height, XY offset, shape"],
+        ["Camera", "5 MP"],
+        ["Resolution", "20 µm standard (15 / 10 / 8 / 5 µm optional)"],
+        ["Repeat accuracy", "Height ≤1 µm, volume / area <1% (4 sigma)"],
+        ["Paste height range", "±550 µm (±1200 µm optional)"],
+        ["Smallest component", "01005 / 03015 (008004 optional)"],
+        ["PCB size", "50 × 50 to 510 × 510 mm"],
+        ["Power", "220 V, 1 kW"]
+      ],
+      apps: ["In-line paste inspection", "High-volume SMT", "Consumer electronics"]
+    },
+    {
+      id: "right-s1200-s2000", image: "assets/img/products/right-s1200-s2000.jpg", cat: "inspection", model: "RIGHT S1200 / S1500 / S2000", variants: ["S1200", "S1500", "S2000"],
+      name: "RIGHT S1200 / S1500 / S2000 Large-Board 3D SPI",
+      summary: "3D solder paste inspection for oversized boards used in new-energy products. Three models cover boards up to 1200, 1500 and 2000 mm long.",
+      features: [
+        "Blue DLP 3D inspection, with an optional second DLP to reduce shadows",
+        "True-colour 3D image",
+        "Reads 1D and 2D barcodes with the camera",
+        "MES port and closed-loop feedback to the screen printer",
+        "Built-in SPC statistics",
+        "Gerber and CAD import, or manual Teach"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Measurement", "3D, blue DLP"],
+        ["Measures", "Volume, area, height, XY offset, shape"],
+        ["Camera", "5 MP (12 MP optional)"],
+        ["Resolution", "20 µm standard (15 / 10 / 8 / 5 µm optional)"],
+        ["Repeat accuracy", "Height ≤1 µm, volume / area <1% (4 sigma)"],
+        ["Paste height range", "±550 µm (±1200 µm optional)"],
+        ["Smallest component", "01005 / 03015 (008004 optional)"],
+        ["Max PCB, S1200", "1200 × 600 mm"],
+        ["Max PCB, S1500", "1500 × 600 mm"],
+        ["Max PCB, S2000", "2000 × 500 mm"],
+        ["Power", "220 V, 2 kW"],
+        ["Weight", "1500 / 1600 / 1800 kg"]
+      ],
+      apps: ["New-energy electronics", "Large boards", "Long boards"]
+    },
+    {
+      id: "right-a216-a218", image: "assets/img/products/right-a216-a218.jpg", cat: "inspection", model: "RIGHT A216 / A218 / Leap", variants: ["A216", "A216D", "A218", "A218D", "Leap"],
+      name: "RIGHT A216 / A218 / Leap Automatic Optical Inspection (AOI)",
+      summary: "In-line AOI machines that find component and soldering defects using AI image processing. Available in single-lane and dual-lane versions.",
+      features: [
+        "AI and neural-network image processing",
+        "Leap models add AI automatic programming for faster setup",
+        "Finds wrong, missing, reversed, tombstoned and shifted parts, and solder defects",
+        "Single-lane and dual-lane models",
+        "Manual or automatic conveyor width adjustment",
+        "Industry 4.0 link to printers, mounters and MES"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Camera", "5 MP or 12 MP, depending on model"],
+        ["Lighting", "RGBW tower light"],
+        ["Resolution", "20 µm standard (15 / 10 / 8 / 5 µm optional)"],
+        ["Smallest component", "01005 / 03015 (008004 optional)"],
+        ["PCB size, dual-lane models", "50 × 50 to 510 × 310 mm ×2 lanes, or 510 × 580 mm in single-lane mode"],
+        ["PCB warp", "±5 mm"],
+        ["Power", "220 V, 1 kW"]
+      ],
+      apps: ["SMT line inspection", "Consumer electronics", "EMS"]
+    },
+    {
+      id: "right-a316", image: "assets/img/products/right-a316.jpg", cat: "inspection", model: "RIGHT A316", variants: ["A316", "A316-D", "A316-XL"],
+      name: "RIGHT A316 Series 3D Automatic Optical Inspection (AOI)",
+      summary: "A high-precision 3D AOI for in-line inspection after reflow. Choose the standard A316, the dual-track A316-D or the large-board A316-XL.",
+      features: [
+        "3D detection of cold solder, insufficient or excess solder, lifting, tombstoning and offset",
+        "Four DLP projectors for 3D height measurement",
+        "12 MP camera (21 MP optional) with telecentric lens",
+        "Rigid cast or marble platform with AC servo motion",
+        "SPC software and MES integration"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Camera", "12 MP (21 MP optional)"],
+        ["Resolution", "10 µm / 15 µm"],
+        ["Height resolution", "0.37 µm"],
+        ["Inspection speed", "450 ms per field of view"],
+        ["Smallest chip", "03015"],
+        ["PCB size, A316", "50 × 50 to 510 × 510 mm"],
+        ["PCB size, A316-D", "50 × 50 to 510 × 320 mm dual track, 510 × 560 mm single track"],
+        ["PCB size, A316-XL", "50 × 80 to 800 × 510 mm"],
+        ["Power", "220 V, 2 kW"],
+        ["Weight", "1100 / 1150 / 1300 kg"]
+      ],
+      apps: ["Post-reflow inspection", "Consumer electronics", "New energy", "Industrial control"]
+    },
+    {
+      id: "right-a1200-a2000", image: "assets/img/products/right-a1200-a2000.jpg", cat: "inspection", model: "RIGHT A1200 / A1500 / A2000", variants: ["A1200", "A1500", "A2000"],
+      name: "RIGHT A1200 / A1500 / A2000 Large-Board AOI",
+      summary: "Automatic optical inspection for oversized boards used in energy storage, solar and new-energy electronics, with a maximum board size of 2000 × 600 mm on the A2000.",
+      features: [
+        "Three models for boards up to 1200, 1500 and 2000 mm long",
+        "Double telecentric lens removes image distortion",
+        "Reads 1D and 2D barcodes with the camera",
+        "GPU image processing",
+        "Works with SPI, pre-reflow AOI and post-reflow AOI for three-point comparison",
+        "Built-in SPC statistics and MES port"
+      ],
+      specs: [
+        ["Brand", "RIGHT Automation"],
+        ["Camera", "5 MP (12 MP optional)"],
+        ["Lighting", "RGBW tower light"],
+        ["Resolution", "20 µm standard (15 / 10 / 8 / 5 µm optional)"],
+        ["Smallest component", "01005 / 03015 (008004 optional)"],
+        ["Max PCB, A1500", "1500 × 600 mm"],
+        ["Max PCB, A2000", "2000 × 600 mm"],
+        ["PCB warp", "±5 mm"],
+        ["Power", "220 V, 2 kW"],
+        ["Weight", "1500 / 1600 / 1800 kg"]
+      ],
+      apps: ["Energy storage", "Solar", "New-energy electronics", "Large boards"]
     },
     {
       id: "lx520il", image: "assets/img/products/lx520il.png", cat: "inspection", model: "LX520iL", art: "spi", featured: true,

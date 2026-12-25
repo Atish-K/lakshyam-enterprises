@@ -29,7 +29,7 @@ Edits to `config.js`, product text in `data.js`, images or CSS show up immediate
 
 ## Publish
 
-**Live site:** https://atish-k.github.io/lakshyam-enterprises/ (GitHub Pages, published from the `main` branch).
+**Live site:** https://lakshyamenterprises.com/ (GitHub Pages, published from the `main` branch).
 
 To update it, commit and push your changes; GitHub republishes within a minute or two:
 
