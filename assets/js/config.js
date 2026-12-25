@@ -21,7 +21,10 @@ window.SITE = {
   whatsapp: "918867590520",
 
   // Enquiries from the contact form are addressed to this email
-  email: "lakshyamenterprises04@gmail.com",
+  email: "info@lakshyamenterprises.com",
+
+  // Shown in the footer and on the contact page for service and support
+  serviceEmail: "service@lakshyamenterprises.com",
 
   // Office address, one line per entry
   address: ["Ground floor, Flat No. 02", "Basaveshwara Badavane, 1st Main", "Vinayaka Nagar, Medahalli", "Bangalore – 560049, Karnataka, India"],
