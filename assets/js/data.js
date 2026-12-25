@@ -23,7 +23,7 @@ window.CATALOG = {
 
   categories: [
     { id: "printing", keywords: "solder paste printer, stencil printer, SMT screen printer, automatic solder paste printing machine, PCB stencil printing machine", div: "line", name: "Solder Paste Printing", art: "printer", blurb: "Automatic and semi-automatic solder paste printers, stencil printers and paste mixers." },
-    { id: "placement", keywords: "pick and place machine, SMT mounter, chip mounter, SMT placement machine", div: "line", name: "Pick & Place Machines", art: "spi", blurb: "Yamaha, Hanwha / Samsung, JUKI and Panasonic SMT mounters." },
+    { id: "placement", keywords: "pick and place machine, SMT mounter, chip mounter, SMT placement machine", div: "line", name: "Pick & Place Machines", art: "spi", blurb: "Yamaha and Panasonic SMT mounters." },
     { id: "soldering", keywords: "reflow oven, wave soldering machine, BGA rework station, lead-free soldering", div: "line", name: "Soldering & Rework", art: "oven", blurb: "Reflow ovens, wave soldering and BGA rework stations." },
     { id: "insertion", keywords: "press-fit machine, pin insertion machine, through-hole insertion", div: "line", name: "Through-Hole & Press-Fit", art: "press", blurb: "Automatic press-fit pin, eyelet and rivet insertion machines." },
     { id: "depaneling", keywords: "PCB depaneling machine, PCB router, V-cut separator, PCB cutter", div: "line", name: "PCB Depaneling", art: "router", blurb: "Routers, V-cut separators and PCB cutters for low-stress singulation." },
@@ -446,54 +446,6 @@ window.CATALOG = {
       features: ["Up to 46,000 CPH under optimum conditions", "Placement accuracy ±0.035 mm", "Components from 03015 mm to W55 × L100 mm, 15 mm tall", "Compact footprint, easy changeover"],
       specs: [["Brand", "Yamaha"], ["Model", "YSM10"], ["Type", "Modular mounter"], ["Placement speed", "46,000 CPH (optimum)"], ["Accuracy", "±0.035 mm"], ["Components", "03015 mm to W55 × L100 mm, height ≤ 15 mm"]],
       apps: ["Mid-volume SMT", "High-mix lines", "LED & lighting"]
-    },
-    {
-      id: "decan-s2", image: "assets/img/products/decan-s2.jpg", cat: "placement", model: "DECAN S2",
-      name: "Hanwha DECAN S2 High-Speed Chip Mounter",
-      summary: "A dual-gantry, high-speed chip mounter from Hanwha (formerly Samsung Techwin), built for fast, flexible placement of chips and ICs.",
-      features: ["Dual-gantry, high-speed configuration", "Rated about 92,000 CPH under optimum conditions", "Flexible handling of chips through to ICs", "Uses Hanwha SME electric feeders and HN nozzles"],
-      specs: [["Brand", "Hanwha (Samsung)"], ["Model", "DECAN S2"], ["Type", "High-speed chip mounter"], ["Gantries", "2"], ["Placement speed", "≈ 92,000 CPH (optimum)"]],
-      apps: ["High-volume SMT", "Mobile & consumer", "LED"]
-    },
-    {
-      id: "sm481", image: "assets/img/products/sm481.jpg", cat: "placement", model: "SM481",
-      name: "Samsung / Hanwha SM481 Chip Mounter",
-      summary: "A proven single-gantry, 10-spindle chip mounter with flying vision — a reliable workhorse for medium-volume SMT lines.",
-      features: ["Single gantry with 10-spindle head", "Flying-vision component recognition", "About 39,000 CPH under optimum conditions", "Long-board option available", "Uses SME electric feeders and HN nozzles"],
-      specs: [["Brand", "Samsung / Hanwha"], ["Model", "SM481"], ["Type", "Chip mounter"], ["Head", "1 × 10 spindles"], ["Placement speed", "≈ 39,000 CPH (optimum)"]],
-      apps: ["Medium-volume SMT", "EMS", "Industrial electronics"]
-    },
-    {
-      id: "rs-1", image: "assets/img/products/rs-1.jpg", cat: "placement", model: "RS-1",
-      name: "JUKI RS-1 Fast Smart Modular Mounter",
-      summary: "JUKI’s single-head fast modular mounter. One head covers 0201 chips to 74 mm ICs, with automatic height selection for tall parts and long-board capability.",
-      features: ["About 42,000 CPH under optimum conditions", "Components from 0201 up to 74 mm square or 50 × 150 mm, 25 mm tall", "Boards up to 650 × 370 mm, or 1,200 × 370 mm long-board", "Placement accuracy ±35 µm (Cpk ≥ 1)", "Uses JUKI RF electric feeders"],
-      specs: [["Brand", "JUKI"], ["Model", "RS-1"], ["Type", "Fast smart modular mounter"], ["Placement speed", "≈ 42,000 CPH (optimum)"], ["Components", "0201 to 74 mm □ or 50 × 150 mm, height ≤ 25 mm"], ["PCB size", "50 × 50 to 650 × 370 mm (1,200 × 370 mm long-board)"], ["Accuracy", "±35 µm (Cpk ≥ 1)"]],
-      apps: ["High-mix SMT", "Long boards", "Automotive & LED"]
-    },
-    {
-      id: "rs-2", image: "assets/img/products/rs-2.jpg", cat: "placement", model: "RS-2",
-      name: "JUKI RS-2 Fast Smart Modular Mounter",
-      summary: "The latest generation of JUKI’s RS platform, with the 8-nozzle TAKUMI head that switches between six component-height levels for faster, more flexible placement.",
-      features: ["Up to 50,000 CPH under optimum conditions", "TAKUMI 8-nozzle head with 6 height levels (1–25 mm)", "Components from 03015 up to 74 mm square or 50 × 150 mm", "Up to 112 feeders with RF08AS", "Uses JUKI RF electric feeders"],
-      specs: [["Brand", "JUKI"], ["Model", "RS-2"], ["Type", "Fast smart modular mounter"], ["Head", "TAKUMI 8-nozzle"], ["Placement speed", "50,000 CPH (optimum)"], ["Components", "03015 to 74 mm □ or 50 × 150 mm, height ≤ 25 mm"], ["Feeder capacity", "Up to 112 (RF08AS)"]],
-      apps: ["High-mix SMT", "EMS", "Industrial electronics"]
-    },
-    {
-      id: "rx-8", image: "assets/img/products/rx-8.jpg", cat: "placement", model: "RX-8",
-      name: "JUKI RX-8 High-Speed Compact Modular Mounter",
-      summary: "A very fast, compact chip shooter: up to 100,000 CPH in a module under 1 metre wide, for high-volume chip placement.",
-      features: ["Up to 100,000 CPH with P20 head", "Components from 0201 to 5 mm square", "Boards 50 × 50 to 510 × 450 mm", "Placement accuracy ±0.04 mm (Cpk ≥ 1)", "Compact 998 mm machine width"],
-      specs: [["Brand", "JUKI"], ["Model", "RX-8"], ["Type", "High-speed compact modular mounter"], ["Placement speed", "100,000 CPH (P20 head)"], ["Components", "0201 to 5 mm □"], ["PCB size", "50 × 50 to 510 × 450 mm"], ["Accuracy", "±0.04 mm (Cpk ≥ 1)"], ["Width", "998 mm"]],
-      apps: ["High-volume chip placement", "Mobile & consumer", "LED"]
-    },
-    {
-      id: "jm-100", image: "assets/img/products/jm-100.jpg", cat: "placement", model: "JM-100",
-      name: "JUKI JM-100 Odd-Form Insertion Mounter",
-      summary: "A JUKI platform for automating through-hole and odd-form component insertion, cutting manual insertion work on mixed-technology boards.",
-      features: ["Automates through-hole and odd-form insertion", "Reduces manual insertion labour and errors", "Suited to mixed SMT / THT assemblies", "Contact us for configuration and component range"],
-      specs: [["Brand", "JUKI"], ["Model", "JM-100"], ["Type", "Odd-form / THT insertion mounter"]],
-      apps: ["Power supplies", "Automotive", "Appliance electronics"]
     },
     {
       id: "npm-w2", image: "assets/img/products/npm-w2.jpg", cat: "placement", model: "NPM-W2", featured: true,
