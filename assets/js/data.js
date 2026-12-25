@@ -15,7 +15,7 @@
  */
 window.CATALOG = {
   divisions: [
-    { id: "line", name: "Line Equipment", blurb: "Printing, soldering, insertion, depaneling and board handling for complete SMT & THT lines." },
+    { id: "line", name: "Line Equipment", blurb: "Printing, placement, soldering, depaneling and board handling for complete SMT & THT lines." },
     { id: "quality", name: "Inspection & Quality", blurb: "3D SPI, AOI, first-article inspection, reflow profiling and test instruments." },
     { id: "support", name: "Process Support", blurb: "Cleaning systems, moisture control, reel splicing and material handling." },
     { id: "supplies", name: "Parts & Consumables", blurb: "OEM-compatible spares, lubricants, adhesives, chemicals and cleanroom supplies." }
@@ -25,7 +25,6 @@ window.CATALOG = {
     { id: "printing", keywords: "solder paste printer, stencil printer, SMT screen printer, automatic solder paste printing machine, PCB stencil printing machine", div: "line", name: "Solder Paste Printing", art: "printer", blurb: "Automatic and semi-automatic solder paste printers, stencil printers and paste mixers." },
     { id: "placement", keywords: "pick and place machine, SMT mounter, chip mounter, SMT placement machine", div: "line", name: "Pick & Place Machines", art: "spi", blurb: "Yamaha and Panasonic SMT mounters." },
     { id: "soldering", keywords: "reflow oven, wave soldering machine, BGA rework station, lead-free soldering", div: "line", name: "Soldering & Rework", art: "oven", blurb: "Reflow ovens, wave soldering and BGA rework stations." },
-    { id: "insertion", keywords: "press-fit machine, pin insertion machine, through-hole insertion", div: "line", name: "Through-Hole & Press-Fit", art: "press", blurb: "Automatic press-fit pin, eyelet and rivet insertion machines." },
     { id: "depaneling", keywords: "PCB depaneling machine, PCB router, V-cut separator, PCB cutter", div: "line", name: "PCB Depaneling", art: "router", blurb: "Routers, V-cut separators and PCB cutters for low-stress singulation." },
     { id: "handling", keywords: "PCB conveyor, PCB loader, PCB unloader, SMT board handling", div: "line", name: "Conveyors & Board Handling", art: "conveyor", blurb: "Loaders, unloaders, buffers, conveyors and assembly work tables." },
     { id: "marking", keywords: "laser marking machine, PCB laser marking machine, QR code laser marking, barcode laser marker, PCB traceability", div: "line", name: "Marking & Final Assembly", art: "laser", blurb: "In-line laser marking of barcodes, QR codes and serial numbers for PCB traceability." },
@@ -535,96 +534,6 @@ window.CATALOG = {
         ["Certification", "CE"]
       ],
       apps: ["BGA / CSP / QFN rework", "Repair centres", "NPI debugging"]
-    },
-
-    /* ───────────── Through-hole & press-fit ───────────── */
-    {
-      id: "ht-pfpr6s", image: "assets/img/products/ht-pfpr6s.png", cat: "insertion", model: "HT-PFPR6S", featured: true,
-      name: "Press-Fit Pin & Rivet Insertion Machine",
-      summary: "A vision-guided cell that inserts press-fit pins from tape-and-reel and rivets / eyelets from Ø1.3 to 4.0 mm into PCBs in one setup — about 200 pins per minute with ±0.018 mm repeatability.",
-      features: [
-        "Separate heads: 1 for press-fit pins, 2 for rivets",
-        "About 200 pins/min (theoretical); about 0.4 s per rivet",
-        "±0.018 mm X/Y repeatability",
-        "Insertion at 0°, 90°, 180°, 270° or multiple angles",
-        "HD industrial CCD for hole positioning",
-        "Left-to-right or right-to-left board flow (specify at order)",
-        "Intel i3 PC with Windows and 7\" LCD"
-      ],
-      specs: [
-        ["Model", "HT-PFPR6S"],
-        ["Components", "Press-fit pins (tape & reel); rivets Ø1.3 – 4.0 mm"],
-        ["Insertion heads", "1 × press-fit pin, 2 × rivet"],
-        ["Pin speed", "≈ 200 pcs/min (theoretical)"],
-        ["Rivet cycle time", "≈ 0.4 s/rivet"],
-        ["X/Y repeatability", "±0.018 mm"],
-        ["Insertion angles", "0 / 90 / 180 / 270° or multi-angle"],
-        ["PCB loading time", "4 s"],
-        ["Max PCB size", "500 × 350 mm"],
-        ["Component clearance", "Top 27 mm, bottom 17 mm"],
-        ["Worktable travel", "X 680 / Y 370 mm (multi-direction); X 580 / Y 370 mm (bilateral)"],
-        ["Hole positioning", "HD industrial CCD"],
-        ["Operating environment", "5 – 40 °C, 10 – 90% RH, non-condensing"],
-        ["Air supply", "6 ± 0.5 kg/cm²"],
-        ["Power", "1-phase 220 V AC, ≈ 3 kW"],
-        ["Machine size", "2250 × 1300 × 1600 mm"],
-        ["Weight", "≈ 1450 kg"]
-      ],
-      apps: ["Automotive connectors", "Power & telecom backplanes", "Press-fit headers", "Eyelet / rivet boards"]
-    },
-    {
-      id: "ht1005", image: "assets/img/products/ht1005.png", cat: "insertion", model: "HT1005",
-      name: "Automatic Eyelet / Rivet Insertion Machine",
-      summary: "Automatically inserts eyelets and rivets into PCBs using one to five heads, each fed from its own vibratory bowl, at 0.4 s per rivet.",
-      features: [
-        "1 to 5 insertion heads, configured to the rivet types you use",
-        "1 to 5 vibration trays for rivet supply",
-        "0.4 s per rivet (excluding PCB movement)",
-        "Handles boards from 50 × 50 mm to 330 × 330 mm"
-      ],
-      specs: [
-        ["Model", "HT1005"],
-        ["Insertion heads", "1 – 5"],
-        ["Rivet supply", "1 – 5 vibration trays"],
-        ["Speed", "0.4 s/rivet (excl. PCB movement)"],
-        ["PCB size", "50 × 50 to 330 × 330 mm"],
-        ["PCB thickness", "0.8 – 1.6 mm"],
-        ["Rivet size", "Ø1.3 – 4.0 mm"],
-        ["Machine size", "1920 × 1400 × 1580 mm (excl. tower light)"],
-        ["Power", "220 V AC, 1-phase, 50 Hz"]
-      ],
-      apps: ["Single-sided boards with eyelets", "Power & appliance PCBs", "Relay & connector mounting"]
-    },
-    {
-      id: "hw-pf30", image: "assets/img/products/hw-pf30.png", cat: "insertion", model: "HW-PF30",
-      name: "Pneumatic Press-Fit Pin Insertion Press",
-      summary: "A pneumatic bench press for press-fit connectors and pins. Pressing force rises with air pressure up to 12,000 N, and the open-arm design accepts large PCBAs.",
-      features: [
-        "Pressing force up to 12,000 N, proportional to supply air pressure",
-        "Head-to-table distance adjustable from 20 to 100 mm",
-        "Stroke limit set by an adjusting nut to suit product and tooling",
-        "Hard-chromed #45 steel table",
-        "Accepts PCBAs up to 300 mm from part to board edge, any length"
-      ],
-      specs: [
-        ["Model", "HW-PF30"],
-        ["Air supply", "0.6 – 0.8 MPa"],
-        ["Max force", "12,000 N"],
-        ["Max working stroke", "80 mm"],
-        ["Head-to-table distance", "20 – 100 mm (adjustable)"],
-        ["Head centre to arm", "300 mm"],
-        ["Table", "#45 steel, Cr-plated, 600 × 450 × 12 mm"],
-        ["Table levelness", "0 – 0.03 mm (X), 0 – 0.05 mm (Y)"],
-        ["Machine size / weight", "600 × 750 × 1000 mm, 130 kg"],
-        ["Stand size / weight", "600 × 850 × 754 mm, 70 kg"],
-        ["Force at 0.1 – 0.2 MPa", "1800 – 3880 N"],
-        ["Force at 0.2 – 0.3 MPa", "3880 – 5500 N"],
-        ["Force at 0.3 – 0.4 MPa", "5500 – 7500 N"],
-        ["Force at 0.4 – 0.5 MPa", "7500 – 9500 N"],
-        ["Force at 0.5 – 0.6 MPa", "9500 – 11,450 N"],
-        ["Force at 0.6 – 0.7 MPa", "11,450 – 12,900 N"]
-      ],
-      apps: ["Press-fit connectors", "Backplanes", "Low-volume press-fit assembly"]
     },
 
     /* ───────────── Depaneling ───────────── */
