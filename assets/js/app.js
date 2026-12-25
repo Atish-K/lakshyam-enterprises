@@ -406,6 +406,8 @@
 
   /* ---------------- Page: products ---------------- */
   function pageProducts() {
+    const builtTitle = document.title;
+    const builtSlug = document.body.dataset.cat || document.body.dataset.div || "";
     // The route (/products/<category or division>/) is written into <body data-cat / data-div> by the page builder
     const route = document.body.dataset;
     const catParam = route.cat || params.get("cat");
@@ -486,7 +488,7 @@
       const slug = state.cat || state.div;
       const qs = state.q ? "?q=" + encodeURIComponent(state.q) : "";
       history.replaceState(null, "", "products/" + (slug ? slug + "/" : "") + qs);
-      document.title = `${title} | ${S.name}`;
+      document.title = slug === builtSlug && !state.q ? builtTitle : `${title} | ${S.name}`;
       syncEnquiryUI();
       observeReveal($("#grid"));
     }
@@ -517,9 +519,6 @@
     const c = catById[p.cat];
     const d = divById[c.div];
     const item = productItem(p);
-    document.title = `${p.name} ${p.model} | ${S.name}`;
-    const md = $('meta[name="description"]');
-    if (md) md.setAttribute("content", p.summary);
 
     const waText = `Hello ${S.name}, I would like a quotation for: ${p.name} (${p.model}).`;
     const highlights = (p.features || []).slice(0, 4);
